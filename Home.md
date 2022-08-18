@@ -18,4 +18,4 @@ property_rect_text_distance_top | 0.38 | =95 / card width
 property_money_circle_distance_topleft | 0.072 | =18 / card width
 property_money_circle_diameter | 0.168 | =42 / card width
 property_money_text_distance_topleft | 0.168 | =42 / card width
-property_money_text_distance_topleft_buffer | 0.072 | =10 / card width
+property_money_text_distance_topleft_buffer | 0.072 | =18 / card width
